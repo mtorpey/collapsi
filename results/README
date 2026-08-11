@@ -1,0 +1,13 @@
+This directory contains the output of the four possible computations that go
+through all possible deals up to symmetry, i.e. those that are called with the
+"all" argument instead of a specific deal.
+
+In each .txt file, the calling command is shown, followed by its output, and
+then finally the time taken and a few words of analysis to help interpret the
+results.
+
+The tqdm progress meter has been removed from output for neatness.
+
+The "solve" command prints deals to the screen that result in a score of
+9. There will be one for each symmetry class, but the exact ones, and their
+order, might be different on different runs due to non-deterministic ordering.

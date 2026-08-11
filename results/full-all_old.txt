@@ -1,0 +1,10 @@
+$ ./collapsi full all_old
+Considering 15765750 boards representing 47297250 deals
+45892629343824 game sequences considered in total
+
+
+
+Time taken: 221h 21m 03s
+
+Analysis: 45,892,629,343,824 game sequences divided by 47,297,250 deals gives an
+average of 970,302 sequences per deal.

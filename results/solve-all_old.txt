@@ -1,0 +1,76 @@
+$ ./collapsi solve all_old
+Considering 15765750 boards representing 47297250 deals
+------------
+ 0R 3  4  1 
+ 1  0B 1  2 
+ 4  3  2  1 
+ 3  2  3  2 
+ R to play
+------------
+R plays Point(3, 2) and gets a score of 9
+------------
+ 0R 3  2  3 
+ 1  0B 3  4 
+ 2  1  2  1 
+ 1  4  3  2 
+ R to play
+------------
+R plays Point(3, 2) and gets a score of 9
+------------
+ 0R 1  2  1 
+ 3  0B 1  4 
+ 2  3  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(2, 3) and gets a score of 9
+------------
+ 0R 1  4  3 
+ 3  0B 3  2 
+ 4  1  2  3 
+ 1  2  1  2 
+ R to play
+------------
+R plays Point(2, 3) and gets a score of 9
+------------
+ 0R 1  0B 3 
+ 3  4  3  2 
+ 2  1  2  3 
+ 1  2  1  4 
+ R to play
+------------
+R plays Point(2, 3) and gets a score of 9
+------------
+ 0R 3  0B 1 
+ 1  4  1  2 
+ 2  3  2  1 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(2, 1) and gets a score of 9
+------------
+ 0R 1  0B 3 
+ 1  2  1  4 
+ 2  1  2  3 
+ 3  4  3  2 
+ R to play
+------------
+R plays Point(2, 3) and gets a score of 9
+------------
+ 0R 3  0B 1 
+ 3  2  3  4 
+ 2  3  2  1 
+ 1  4  1  2 
+ R to play
+------------
+R plays Point(2, 1) and gets a score of 9
+Scores: [0, 0, 3047730, 12127044, 23147802, 5505996, 3238032, 87936, 142686, 24, 0, 0, 0, 0, 0, 0]
+
+
+
+Time taken: 7h 10m 12s
+
+Analysis: 24 boards (8 up to symmetry, shown in output) resulted in the
+shortest possible game, 7 plies (i.e. a score of 9). The list shows the number
+of deals resulting in the given score, from 0 to 15. The game is (16 - score)
+plies long.

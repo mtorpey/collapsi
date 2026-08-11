@@ -1,10 +1,1429 @@
-$ cargo run -r -- --all-full
-    Finished `release` profile [optimized] target(s) in 0.01s
-     Running `target/release/collapsi --all-full`
+$ ./collapsi solve all
 Considering 15765750 boards representing 47297250 deals
-100%|███████████████████| 15765750/15765750 [1492:03<00:00, 176.11it/s]
-4941085937496 game sequences considered in total
+------------
+ 1R 3  4  1 
+ 1  1B 1  2 
+ 2  1  2  3 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  4  1 
+ 1  1B 1  2 
+ 4  1  2  3 
+ 3  2  3  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  1 
+ 1  1B 1  2 
+ 2  1  2  3 
+ 3  4  3  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  1 
+ 1  1B 1  2 
+ 2  1  4  3 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  1 
+ 1  1B 1  2 
+ 4  1  2  3 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  1 
+ 1  1B 1  4 
+ 2  1  2  3 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  1 
+ 1  1B 1  4 
+ 2  1  2  3 
+ 3  4  3  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  4  3 
+ 1  1B 1  2 
+ 2  1  2  1 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  4  3 
+ 1  1B 1  2 
+ 2  1  2  3 
+ 1  2  3  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  4  3 
+ 1  1B 1  2 
+ 2  1  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  4  3 
+ 1  1B 1  2 
+ 4  1  2  1 
+ 3  2  3  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  4  3 
+ 1  1B 1  2 
+ 4  1  2  3 
+ 1  2  3  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  4  3 
+ 1  1B 1  2 
+ 4  1  2  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 1  1B 1  4 
+ 2  1  2  1 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 1  1B 1  4 
+ 2  1  2  1 
+ 3  4  3  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 1  1B 1  4 
+ 2  1  2  3 
+ 1  2  3  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 1  1B 1  4 
+ 2  1  2  3 
+ 1  4  3  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 1  1B 1  4 
+ 2  1  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 1  1B 1  4 
+ 2  1  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 1  1B 1  2 
+ 2  1  2  1 
+ 3  4  3  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 1  1B 1  2 
+ 2  1  2  3 
+ 1  4  3  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 1  1B 1  2 
+ 2  1  2  3 
+ 3  4  1  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 1  1B 1  2 
+ 2  1  4  1 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 1  1B 1  2 
+ 2  1  4  3 
+ 1  2  3  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 1  1B 1  2 
+ 2  1  4  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 1  1B 1  2 
+ 4  1  2  1 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 1  1B 1  2 
+ 4  1  2  3 
+ 1  2  3  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 1  1B 1  2 
+ 4  1  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  4  1  2 
+ 2  1  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  4  1  2 
+ 2  3  2  1 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  4  1  2 
+ 2  3  2  3 
+ 1  2  1  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  4  1  2 
+ 4  1  2  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  4  1  2 
+ 4  3  2  1 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  4  1  2 
+ 4  3  2  3 
+ 1  2  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 1  2  1  2 
+ 4  3  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 1  2  1  2 
+ 4  3  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 1  2  1  2 
+ 4  3  4  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 1  2  1  4 
+ 2  3  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 1  2  1  4 
+ 4  3  2  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 1  4  1  2 
+ 2  3  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 1  4  1  2 
+ 4  3  2  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 1  4  1  2 
+ 2  3  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 1  4  1  2 
+ 4  3  2  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  2  1  2 
+ 4  1  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  2  1  2 
+ 4  1  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  2  1  2 
+ 4  1  4  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  2  1  2 
+ 4  3  2  1 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  2  1  2 
+ 4  3  2  1 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  2  1  2 
+ 4  3  2  3 
+ 1  2  1  4 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  2  1  2 
+ 4  3  2  3 
+ 1  4  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  2  1  2 
+ 4  3  4  1 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  2  1  2 
+ 4  3  4  3 
+ 1  2  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  2  1  4 
+ 2  1  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  2  1  4 
+ 2  3  2  1 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  2  1  4 
+ 2  3  2  3 
+ 1  4  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  2  1  4 
+ 4  1  2  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  2  1  4 
+ 4  3  2  1 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 3  1B 1 
+ 3  2  1  4 
+ 4  3  2  3 
+ 1  2  1  2 
+ R to play
+------------
+R plays Point(0, 1) and gets a score of 9
+------------
+ 1R 1  4  1 
+ 1  1B 1  2 
+ 2  3  2  3 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  4  1 
+ 1  1B 1  2 
+ 4  3  2  3 
+ 3  2  3  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 3  4  3 
+ 3  2  1  2 
+ 4  1  1B 1 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  4  1 
+ 3  1B 1  2 
+ 2  1  2  3 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  4  1 
+ 3  1B 1  2 
+ 4  1  2  3 
+ 3  2  3  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  2  1  2 
+ 4  1  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  2  1  2 
+ 4  1  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  2  1  2 
+ 4  1  4  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  2  1  2 
+ 4  3  2  1 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  2  1  2 
+ 4  3  2  1 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  2  1  2 
+ 4  3  2  3 
+ 1  2  1  4 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  2  1  2 
+ 4  3  2  3 
+ 1  4  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  2  1  2 
+ 4  3  4  1 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  2  1  2 
+ 4  3  4  3 
+ 1  2  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  2  1  4 
+ 2  1  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  2  1  4 
+ 2  3  2  1 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  2  1  4 
+ 2  3  2  3 
+ 1  4  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  2  1  4 
+ 4  1  2  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  2  1  4 
+ 4  3  2  1 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  2  1  4 
+ 4  3  2  3 
+ 1  2  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 3  2  1  4 
+ 2  1  1B 1 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 1  2  1  2 
+ 4  3  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 1  2  1  2 
+ 4  3  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 1  2  1  2 
+ 4  3  4  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 1  2  1  4 
+ 2  3  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 1  2  1  4 
+ 4  3  2  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 3  2  3 
+ 3  4  1  2 
+ 2  1  1B 1 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  4  1  2 
+ 2  1  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  4  1  2 
+ 2  3  2  1 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  4  1  2 
+ 2  3  2  3 
+ 1  2  1  4 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  4  1  2 
+ 4  1  2  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  4  1  2 
+ 4  3  2  1 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 3 
+ 3  4  1  2 
+ 4  3  2  3 
+ 1  2  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 1  2  1  4 
+ 2  3  2  3 
+ 3  4  3  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 1  2  1  4 
+ 4  3  2  3 
+ 3  2  3  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  4  3 
+ 1  1B 1  2 
+ 2  1  2  3 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  4  3 
+ 1  1B 1  2 
+ 2  3  2  1 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  4  3 
+ 1  1B 1  2 
+ 2  3  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  4  3 
+ 1  1B 1  2 
+ 4  1  2  3 
+ 3  2  3  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  4  3 
+ 1  1B 1  2 
+ 4  3  2  1 
+ 3  2  3  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  4  3 
+ 1  1B 1  2 
+ 4  3  2  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  4  3 
+ 1  1B 3  2 
+ 4  1  2  1 
+ 3  2  3  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  4  3 
+ 1  1B 3  2 
+ 4  1  2  3 
+ 1  2  3  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  4  3 
+ 1  1B 3  2 
+ 4  1  2  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 1  4  1  2 
+ 2  3  2  3 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 1  4  1  2 
+ 4  3  2  3 
+ 3  2  3  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  4  3 
+ 3  1B 1  2 
+ 2  1  2  1 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  4  3 
+ 3  1B 1  2 
+ 2  1  2  3 
+ 1  2  3  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  4  3 
+ 3  1B 1  2 
+ 2  1  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  4  3 
+ 3  1B 1  2 
+ 4  1  2  1 
+ 3  2  3  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  4  3 
+ 3  1B 1  2 
+ 4  1  2  3 
+ 1  2  3  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  4  3 
+ 3  1B 1  2 
+ 4  1  2  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  1  2 
+ 4  3  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  1  2 
+ 4  3  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  1  2 
+ 4  3  4  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  1  4 
+ 2  1  2  3 
+ 3  4  3  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  1  4 
+ 2  3  2  1 
+ 3  4  3  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  1  4 
+ 2  3  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  1  4 
+ 4  1  2  3 
+ 3  2  3  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  1  4 
+ 4  3  2  1 
+ 3  2  3  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  1  4 
+ 4  3  2  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  3  2 
+ 4  1  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  3  2 
+ 4  1  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  3  2 
+ 4  3  2  1 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  3  2 
+ 4  3  2  1 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  3  2 
+ 4  3  2  3 
+ 1  2  1  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  3  2 
+ 4  3  2  3 
+ 1  4  1  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  3  4 
+ 2  1  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  3  4 
+ 2  3  2  1 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  2  3  4 
+ 2  3  2  3 
+ 1  4  1  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  4  1  2 
+ 2  1  2  3 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  4  1  2 
+ 2  3  2  1 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  4  1  2 
+ 2  3  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  4  1  2 
+ 4  1  2  3 
+ 3  2  3  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  4  1  2 
+ 4  3  2  1 
+ 3  2  3  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  4  1  2 
+ 4  3  2  3 
+ 3  2  1  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  4  3  2 
+ 2  1  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  4  3  2 
+ 2  3  2  1 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  1B 1 
+ 3  4  3  2 
+ 2  3  2  3 
+ 1  2  1  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 1  2 
+ 2  1  2  3 
+ 3  4  3  4 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 1  2 
+ 2  1  4  3 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 1  2 
+ 4  1  2  3 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 1  4 
+ 2  1  2  3 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 1  4 
+ 2  1  2  3 
+ 3  4  3  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 1  4 
+ 2  3  2  1 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 1  4 
+ 2  3  2  1 
+ 3  4  3  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 1  4 
+ 2  3  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 1  4 
+ 2  3  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 3  2 
+ 2  1  2  1 
+ 3  4  3  4 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 3  2 
+ 2  1  2  3 
+ 1  4  3  4 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 3  2 
+ 2  1  2  3 
+ 3  4  1  4 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 3  2 
+ 4  1  2  1 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 3  2 
+ 4  1  2  3 
+ 1  2  3  4 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 3  2 
+ 4  1  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 3  4 
+ 2  1  2  1 
+ 3  4  3  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 3  4 
+ 2  1  2  3 
+ 1  4  3  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 1  1B 3  4 
+ 2  1  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(0, 3) and gets a score of 9
+------------
+ 1R 1  2  1 
+ 1  1B 1  4 
+ 2  3  2  3 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  2  1 
+ 1  1B 1  4 
+ 2  3  2  3 
+ 3  4  3  2 
+ R to play
+------------
+R plays Point(3, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 3  1B 1  2 
+ 2  1  2  1 
+ 3  4  3  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 3  1B 1  2 
+ 2  1  2  3 
+ 1  4  3  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 3  1B 1  2 
+ 2  1  2  3 
+ 3  4  1  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 3  1B 1  2 
+ 2  1  4  1 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 3  1B 1  2 
+ 2  1  4  3 
+ 1  2  3  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 3  1B 1  2 
+ 2  1  4  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 3  1B 1  2 
+ 4  1  2  1 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 3  1B 1  2 
+ 4  1  2  3 
+ 1  2  3  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 3  1B 1  2 
+ 4  1  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 3  1B 1  4 
+ 2  1  2  1 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 3  1B 1  4 
+ 2  1  2  1 
+ 3  4  3  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 3  1B 1  4 
+ 2  1  2  3 
+ 1  2  3  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 3  1B 1  4 
+ 2  1  2  3 
+ 1  4  3  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 3  1B 1  4 
+ 2  1  2  3 
+ 3  2  1  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  3 
+ 3  1B 1  4 
+ 2  1  2  3 
+ 3  4  1  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  1 
+ 3  1B 1  2 
+ 2  1  2  3 
+ 3  4  3  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  1 
+ 3  1B 1  2 
+ 2  1  4  3 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  1 
+ 3  1B 1  2 
+ 4  1  2  3 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  1 
+ 3  1B 1  4 
+ 2  1  2  3 
+ 3  2  3  4 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+------------
+ 1R 1  2  1 
+ 3  1B 1  4 
+ 2  1  2  3 
+ 3  4  3  2 
+ R to play
+------------
+R plays Point(1, 0) and gets a score of 9
+Scores: [0, 0, 1633818, 16279812, 7652868, 19830630, 1248372, 641520, 9705, 525, 0, 0, 0, 0, 0, 0]
 
-4941085937496 positions
-/ 47297250 boards
-= 104469 positions per board
+
+
+
+Time taken: 1h 31m 52s
+
+Analysis: 525 boards (177 up to symmetry, shown in output) resulted in the
+shortest possible game, 7 plies (i.e. a score of 9). The list shows the number
+of deals resulting in the given score, from 0 to 15. The game is (16 - score)
+plies long.
