@@ -1,0 +1,67 @@
+\documentclass[a4paper,11pt]{letter}
+
+\usepackage{fullpage}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage[UKenglish]{isodate}
+\usepackage{tgpagella}
+
+\signature{\vspace{-4em}\includegraphics[width=0.2\textwidth]{/home/mtorpey/signature} \\ Dr~Michael Young}
+\address{
+  School of Computer Science\\
+  University of St Andrews\\
+  Jack Cole Building\\
+  North Haugh\\
+  St Andrews\\
+  KY16 9SX\\
+  \textsc{scotland}\\
+  \\
+  \texttt{mct25@st-andrews.ac.uk}
+}
+
+\begin{document}
+
+\begin{letter}{}
+
+\opening{\vspace{-2em}Dear editorial board,}
+
+Please find attached a manuscript entitled ``Collapsi is strongly solved'' for
+your consideration for publication in the ICGA Journal.
+
+\textit{Collapsi} is a new game designed by Mark S.~Ball of the popular YouTube
+channel \textit{Riffle Shuffle \& Roll} in 2025. Its
+\href{https://youtu.be/6vYEHdjlw3g}{introductory video} has been viewed over
+200,000 times, and a community has since emerged around it.
+
+The game is distinguished by its game board which consists of a random
+configuration of playing cards. While several
+\href{https://riffleshuffleandroll.itch.io/collapsi/community}{pieces of
+  software} have been composed for playing the game and solving individual
+boards, no previous attempt has been made to establish any general results
+across the range of all possible deals.
+
+This paper contributes a strong solution to the game, including an analysis over
+all possible boards that can be constructed, something that does not appear to
+have been attempted before due to the apparently large search space. The
+solution is made possible by careful symmetry breaking, reducing the search
+space to something tractable, as documented in Section 3.
+
+The ICGA Journal routinely publishes solutions to games of this kind
+(two-player, grid-based games of complete information) but there is so far no
+paper on \textit{Collapsi}, and its unique use of a randomised setup with
+playing cards make it an interesting new game to consider, besides its
+popularity.
+
+The paper is short, focused, and accessible to readers at a range of levels of
+expertise.  All the results are reproducible using the original
+\href{https://github.com/mtorpey/collapsi}{solver} referenced in the paper,
+which is fast, well documented, and openly available.
+
+I believe the work will be of interest to the readers of the ICGA Journal, and I
+hope it will be considered for inclusion. Please do not hesitate to contact me
+if I can offer any further information.
+
+\closing{Yours sincerely,}
+
+\end{letter}
+\end{document}
