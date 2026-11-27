@@ -9,9 +9,13 @@
 \usepackage[hidelinks]{hyperref}
 \usepackage[UKenglish]{isodate}
 \usepackage{pgf-pie}
+\usepackage{pgfplots}
 \usepackage{tcolorbox}
 \usepackage{xcolor}
 \usepackage{url}
+
+\pgfplotsset{compat=1.10}
+
 
 %
 % Macros for rendering grids of cards
@@ -261,6 +265,44 @@ number of plies and blue with an even number of plies.
   \end{tabular}
   \label{tab:game-length}
 \end{table}
+
+\begin{figure}
+  \pgfplotstableread{
+    0 0
+    1 0
+    2 0
+    3 0
+    4 0
+    5 0
+    6 0
+    7 .000525
+    8 .009705
+    9 .641520
+    10 1.248372
+    11 19.830630
+    12 7.652868
+    13 16.279812
+    14 1.633818
+  }\gamelengthtable
+  \begin{tikzpicture}
+    \begin{axis}[
+      ybar,
+      bar width=1,
+      bar shift=0pt,
+      xlabel={Number of plies},
+      xmin=6.5,
+      xmax=14.5,
+      xtick={7,8,...,14},
+      xtick pos=bottom,
+      ylabel={Deals (millions)},
+      ymin=0,
+      ]
+      \addplot +[x filter/.code={\ifodd\coordindex\def\pgfmathresult{}\fi}] table {\gamelengthtable};
+      \addplot +[x filter/.code={\ifodd\coordindex\relax\else\def\pgfmathresult{}\fi}] table {\gamelengthtable};
+    \end{axis}
+  \end{tikzpicture}
+  \caption{Length of game with perfect play, shown as a plot}
+\end{figure}
 
 A win can never be forced in as few as 6 plies, and there are only 525 deals (177
 up to symmetry) in which red can force a win in the minimum 7 plies, of which
