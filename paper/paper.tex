@@ -19,8 +19,10 @@
 \tcbset{height=0.9cm, width=0.8cm, valign=center, halign=center, left=0cm, right=0cm, colback=white}
 \newcommand\card[1]{\begin{tcolorbox}#1\end{tcolorbox}}
 \newcommand\emphcard[1]{\begin{tcolorbox}[colback=gray!40]#1\end{tcolorbox}}
-\newcommand\redpawn{{\LARGE\textbf{\textcolor{red!80!black}{R}}}}
-\newcommand\bluepawn{{\LARGE\textbf{\textcolor{blue!80!black}{B}}}}
+\newcommand\redletter{\textbf{\textcolor{red!80!black}{R}}}
+\newcommand\blueletter{\textbf{\textcolor{blue!80!black}{B}}}
+\newcommand\redpawn{\LARGE \redletter}
+\newcommand\bluepawn{\LARGE \blueletter}
 
 \newcommand\customboard[8]{
   \setlength{\tabcolsep}{0.1cm}
@@ -99,7 +101,7 @@ coloured pawn, with the first player controlling red and the second player
 blue. The
 board is a set of 16 playing cards taken from a standard deck -- four aces, four
 2s, four 3s, two 4s and two jacks -- shuffled and arranged into a $4\times 4$
-grid, an example layout being shown in Figure~\ref{fig:board}.The red pawn is
+grid, an example layout being shown in Figure~\ref{fig:board}. The red pawn is
 placed on the first revealed jack, the blue pawn on the second revealed jack.
 The players then take turns
 (\textit{plies}) to move with red going first.
@@ -128,7 +130,9 @@ This study considers which player wins in various layouts given perfect play.
 
 \section{Game length}
 
-In analysing games, besides just considering which player has a winning
+Since a card is turned face down each ply and a pawn can never sit on a
+face-down card, a Collapsi game must terminate in 14 plies at most.
+In analysing finite games of complete information like this, besides just considering which player has a winning
 strategy, it is common to evaluate how many plies a game lasts assuming perfect
 play on both sides, as when computing endgame tablebases such as those for
 chess~\cite{endgame}.
@@ -166,8 +170,11 @@ We can also constrain the position of the blue-pawn jack without loss of
 generality, to take advantage of reflections in the board. There are 15 possible
 positions for the blue-pawn jack, but two such positions are strategically
 equivalent if they have the same $(x, y)$ distance between the two jacks,
-possibly including an $x$--$y$ swap (diagonal reflection). The
-possible distances are shown in Figure~\ref{fig:jack-distances}, with one
+possibly including an $x$--$y$ swap (diagonal reflection). Note that we again
+use the toroidal nature of the board to calculate these distances, so that the
+distance from the top-left corner to the bottom-left corner is $(0, 1)$.
+
+The possible distances are shown in Figure~\ref{fig:jack-distances}, with one
 representative of each distance highlighted: these 5 positions are the positions
 considered for the blue-pawn jack when searching.
 
