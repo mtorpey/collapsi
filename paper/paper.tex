@@ -221,9 +221,12 @@ were performed using a 13th Gen Intel Core i5-13500 processor. All 15~765~750
 deals can be enumerated in 3.3 seconds and then explored and solved in parallel.
 
 The algorithm used for evaluating game positions was minimax search with
-alpha--beta pruning and unlimited depth. This was applied both for the simple
-goal of finding a winning move, and for the stricter goal of optimising score
-with respect to game length.
+alpha--beta pruning. Since a Collapsi game always ends within 14 plies, this
+search was allowed to explore branches all the way to the conclusion of a game,
+ensuring an accurate solution rather than an estimate based on a static
+evaluation metric. This was applied both for the simple goal of finding a
+winning move, and for the stricter goal of optimising score with respect to game
+length.
 
 Given a particular board, it can be determined whether the current player is in
 a winning position, and if so a game-length-perfect move can be computed, in around
@@ -235,7 +238,12 @@ database of game positions, since the results can be computed on demand for most
 relevant applications.
 
 The result with game-length-perfect play was determined for all deals in a
-search that took 92 minutes using 20 cores. All results can be
+search that took 92 minutes using 20 cores. The separate consideration of each
+board makes this an easily parallelised problem, with 20 cores providing a
+N$\times$ speedup in practice over the HH hours MM minutes taken by a single
+core. Optimising memory usage further might make this more effective still.
+
+All results can be
 reproduced by following the instructions provided in the solver's readme
 file~\cite{github}.
 

@@ -1,0 +1,7 @@
+Reviewer 1
+
+The first three points are very clear, and have been corrected straightforwardly in the text. The fourth point is addressed with a visualisation as suggested, although a bar chart has been chosen over a stacked histogram, since the number of plies that allow red or blue to win are incomparable (odd for red, even for blue). The bar chart has been coloured accordingly, and clarification shown using an additional column in Table 1. The final point raises some interesting questions – I don't know the answers to these, but they have now been addressed in Section 7 as possible future work.
+
+Reviewer 2
+
+The reviewer mentioned it is "impossible to prove that there is no depth limitation in alpha-beta pruning". This is true in games of unbounded depth, but in Collapsi the game always terminates in at most 14 plies, and so the tree exploration was in fact carried out all the way to the end of the game, ensuring a perfect solution. This has been clarified in the text.
