@@ -145,7 +145,11 @@ chess~\cite{endgame}.
 For Collapsi we consider play where the winning player attempts to win in as few
 plies as possible, and the losing player attempts to prolong the game, ideally
 to the maximum game length of 14 plies. We refer to this as
-\textit{game-length-perfect play}. We can evaluate an end-of-game position to
+\textit{game-length-perfect play}.
+
+Since a single card is turned face down each turn, the objective of minimising
+number of plies is equivalent to maximising face-up cards.
+We can therefore evaluate an end-of-game position to
 the number of cards remaining face-up if red wins, and the negative of this
 number if blue wins -- this is a function that the red player is trying to
 maximise, and the blue player is trying to minimise.
@@ -238,10 +242,13 @@ database of game positions, since the results can be computed on demand for most
 relevant applications.
 
 The result with game-length-perfect play was determined for all deals in a
-search that took 92 minutes using 20 cores. The separate consideration of each
-board makes this an easily parallelised problem, with 20 cores providing a
-N$\times$ speedup in practice over the HH hours MM minutes taken by a single
-core. Optimising memory usage further might make this more effective still.
+search that took
+92 minutes % 1:31:52
+using 20 cores. The separate consideration of each board makes this an easily
+parallelised problem, with 20 cores providing an 11.5$\times$ speedup in
+practice over the 17 hours 33 minutes % 17:32:51
+taken by a single core. Optimising memory access and other shared resources
+further might make this more effective still.
 
 All results can be
 reproduced by following the instructions provided in the solver's readme
@@ -310,7 +317,7 @@ number of plies and blue with an even number of plies.
       \addplot +[x filter/.code={\ifodd\coordindex\relax\else\def\pgfmathresult{}\fi}] table {\gamelengthtable};
     \end{axis}
   \end{tikzpicture}
-  \caption{Length of game with perfect play, shown as a plot}
+  \caption{Length of game with perfect play, shown as a plot.}
 \end{figure}
 
 A win can never be forced in as few as 6 plies, and there are only 525 deals (177
